@@ -40,8 +40,58 @@ api-connect/
         └── usuarioRoutes.js
 ```
 
----
-
 ## Pré-requisitos:
 - Node.js instalado
 - Git instalado
+
+
+## Exemplos de Payload e Respostas
+
+**Corpo da Requisição (Body JSON):**
+---
+> {
+  "nome": "Gabriel Stein",
+  "email": "gabriel@email.com"
+}
+
+**Resposta de Sucesso (201 Created):**
+
+> {
+  "success": true,
+  "data": {
+    "id": 3,
+    "nome": "Gabriel Stein",
+    "email": "gabriel@email.com"
+  }
+}
+
+**Resposta de Erro — Campo Ausente (400 Bad Request):**
+
+> {
+  "success": false,
+  "error": "O campo \"email\" é obrigatório e deve ser um texto válido."
+}
+
+**Resposta de Erro — E-mail Duplicado (400 Bad Request):**
+
+> {
+  "success": false,
+  "error": "O e-mail informado já está cadastrado na plataforma."
+}
+
+**Resposta de Sucesso (200 OK):*
+>{
+  "success": true,
+  "data": {
+    "id": 1,
+    "nome": "Ana Silva",
+    "email": "ana.silva@email.com"
+  }
+}
+
+**Resposta de Erro (404 Not Found):**
+
+> {
+  "success": false,
+  "error": "Usuário não encontrado."
+}
