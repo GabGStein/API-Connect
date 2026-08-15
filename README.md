@@ -42,8 +42,6 @@ api-connect/
 
 ---
 
-## Como Executar o Projeto Localmente
-
-**Pré-requisitos:**
+## Pré-requisitos:
 - Node.js instalado
 - Git instalado
